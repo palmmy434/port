@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Palm • Portfolio</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div class="nav-left">
+        <a href="#work" class="nav-link">My Work</a>
+        <a href="#about" class="nav-link">About</a>
+      </div>
+
+      <a href="#home" class="nav-logo">
+        <span class="logo-emoji">🧑‍💻</span>
+        <span class="brand">My Portfolio</span>
+      </a>
+
+      <div class="nav-right">
+        <a href="#footer" class="nav-link">Footer</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <header id="home" class="hero" role="banner">
+    <div class="hero-overlay">
+      <h1>Welcome to <span class="accent">Palm’s Portfolio</span></h1>
+      <p>Explore my HTML & CSS projects — each week I built something new and exciting.</p>
+      <a href="#work" class="btn">See My Work</a>
+    </div>
+  </header>
+
+ 
+  <section id="work" class="section container">
+    <h2>My Work</h2>
+    <div class="cards">
+
+    
+      <article class="card">
+        <img src="Screenshot 2568-09-01 at 13.37.19.png" alt="Week 7 preview"/>
+        <h1>Week 7 – Movie Site</h1>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://palmmy434.github.io/Wewek-7-The-Way-Of-The-Web/">View Website</a>
+      </article>
+
+
+      <article class="card">
+        <img src="Screenshot 2568-09-01 at 13.38.43.png" alt="Week 6 preview"/>
+        <h1>Week 6 – FLOAT: My Fur-ever Friend</h1>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://palmmy434.github.io/Week-6-FLOAT-MY-FUR-EVER-FRIEND/">View Website</a>
+      </article>
+
+   
+      <article class="card">
+        <img src="Screenshot 2568-09-01 at 13.40.23.png" alt="Week 5 preview"/>
+        <h1>Week 5 – Game of Floats</h1>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://palmmy434.github.io/Week-5-Game-of-Floats/">View Website</a>
+      </article>
+
+      
+      <article class="card">
+        <img src="Screenshot 2568-09-01 at 13.41.12.png" alt="Week 3 preview"/>
+        <h1>Week 3 – Mr Lean</h1>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://palmmy434.github.io/Week-3-The-Box-Model/">View Website</a>
+      </article>
+
+    </div>
+  </section>
+
+
+  <section id="about" class="section container about">
+    <div class="about-grid">
+      <div>
+        <h2>About Me</h2>
+        <p>Hello! My name is <strong>Palm</strong>, and I’m currently a student learning how to design and build
+           websites using HTML and CSS. This portfolio is the result of weekly practice, where I experiment with
+           layout techniques, styling, and best practices in modern web design.</p>
+
+        <p>I enjoy the creative side of coding — turning simple text into something that looks polished, clean,
+           and user-friendly. Every project here reflects my progress, from learning the box model and flexbox,
+           to creating responsive layouts that adapt to any screen size. I always challenge myself to make each
+           site look more professional than the last.</p>
+
+        <p>Outside of schoolwork, I love movies, cooking, and playing snooker 🎱. These hobbies inspire me with
+           ideas that I bring into my designs, whether it’s experimenting with colors, creating fun layouts, or
+           just adding a little bit of personality into the work I do. My goal is to keep improving until I can
+           create websites that are both beautiful and useful in the real world.</p>
+      </div>
+
+      <img class="about-img" src="Photo on 1-9-2568 BE at 13.44.jpg" alt="Palm portrait"/>
+    </div>
+  </section>
+
+  
+  <footer id="footer" class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Palm • Class 10 • All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
